@@ -16,9 +16,13 @@ If you want to submit patches or pull requests to Kyua, please follow the instru
 
 * It is OK and expected for you to `git push --force` on **non-master** branches.  This is required if you need to go through the commit-test cycle more than once for any given branch after you have done a rebase.
 
+* Do not send pull requests that subsume other older pull requests.  Each major change being submitted belongs in a different pull request, which is trivial if you use one branch per change as recommended here.
+
+# Notes on commit messages
+
 * Follow standard Git commit message guidelines.  The first line has a maximum length of 60 characters, does not terminate in a period, and has to summarize the whole commit.  Then a blank line comes, and then multiple plain-text paragraphs provide details on the commit if necessary with a maximum length of 72–75 characters per line.  Vim has syntax highlighting for this and will tell you when you go above the maximum line lengths.
 
-* Do not send pull requests that subsume other older pull requests.  Each major change being submitted belongs in a different pull request, which is trivial if you use one branch per change as recommended here.
+* Use the imperative tense.  Say `Add foo-bar` or `Fix baz` instead of `Adding blah` or `Added blah`.
 
 # Notes on fixing issues
 
