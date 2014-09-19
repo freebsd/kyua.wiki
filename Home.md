@@ -4,6 +4,7 @@ Welcome to the kyua wiki!
 
 * [[About]]
 * [[Installation]]
+* [[Contributing]]: Guidelines on how to provide sane patches and pull requests; please read.
 
 # Documentation
 
