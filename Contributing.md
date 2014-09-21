@@ -20,7 +20,7 @@ If you want to submit patches or pull requests to Kyua, please follow the instru
 
 # Notes on commit messages
 
-* Follow standard Git commit message guidelines.  The first line has a maximum length of 60 characters, does not terminate in a period, and has to summarize the whole commit.  Then a blank line comes, and then multiple plain-text paragraphs provide details on the commit if necessary with a maximum length of 72–75 characters per line.  Vim has syntax highlighting for this and will tell you when you go above the maximum line lengths.
+* Follow standard Git commit message guidelines.  The first line has a maximum length of 50 characters, does not terminate in a period, and has to summarize the whole commit.  Then a blank line comes, and then multiple plain-text paragraphs provide details on the commit if necessary with a maximum length of 72–75 characters per line.  Vim has syntax highlighting for this and will tell you when you go above the maximum line lengths.
 
 * Use the imperative tense.  Say `Add foo-bar` or `Fix baz` instead of `Adding blah` or `Added blah`.
 
@@ -44,8 +44,14 @@ Very generic, non-exhaustive notes:
 
 * Indentation is *always* using spaces, not tabs.  The only exception are `Makefile`s, where any continuation line within a target must be prefixed by a *single tab*.
 
+* Lines must not be over 80 characters.
+
 * No trailing whitespace.
+
+* Two spaces after end-of-sentence periods.
 
 * Two blank lines between functions.  If there are two blank lines among code blocks, they usually exist for a reason; keep them.
 
 * Use proper punctuation for sentences.  Always start with a capital letter and terminate with a period.
+
+* In C++ code, prefix all C identifiers with `::`.
