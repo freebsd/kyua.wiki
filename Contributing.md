@@ -6,6 +6,10 @@ If you want to submit patches or pull requests to Kyua, please follow the instru
 
 * Please assign copyright of your changes to Google Inc. and use the 3-clause BSD license text included throughout the codebase (see `COPYING`).  Keeping the whole project owned by a single entity is important, particularly to avoid the problem of having to replicate potentially hundreds of different copyright notes in documentation materials, etc.
 
+# Communication
+
+* Subscribe to [kyua-log](https://groups.google.com/forum/#!forum/kyua-log) to get notifications on new commits, Travis CI results, or changes to bugs.
+
 # Notes on the workflow
 
 * Always work on a non-master branch.
