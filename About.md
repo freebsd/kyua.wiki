@@ -41,14 +41,6 @@ Consider the following use cases for this rationale:
 
 In an ideal world, the above test scenarios could be covered by your software vendor during their Q.A. and release engineering processes. Unfortunately, in the open source world, it's unfeasible for a provider to test every possibly package combination under every possible hardware build with every possible operating system that the users might have. The idea is that, by pushing the ability to perform testing on the users' own systems, the users will become more confident of their setups and the developers will be able to catch more integration bugs than they usually would.
 
-# Modules
-
-Kyua is a project made up of various modules, which can be found in the list that follows. Components down the list depend on components before them:
-
-* `kyua-testers`: Scriptable tools to interact with test programs. This package intends to remove all the complex logic of dealing with test programs that implement different interfaces from the front-end tools.
-* `kyua-cli`: Command-line interface to Kyua. This also implements all the logic to run tests, record their results and generate reports.
-* `kyua-atf-compat`: Drop-in replacement for the tools that ship with `atf`. These implementation use the `kyua` tool instead.
-
 # Supported test interfaces
 
 Kyua includes a generic test engine. What this means is that the runtime system of Kyua can execute tests implemented using various "interfaces"; i.e. it can run tests that use different libraries and/or frameworks.
