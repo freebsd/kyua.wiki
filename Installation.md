@@ -16,12 +16,12 @@ To our knowledge, the following packages exist:
 
 # Building from sources
 
-Building Kyua is a fairly straightforward process assuming you have all the dependencies in place. This assumes that you use one of the published release files; however, if you want to build the tree from the GitHub repository, you will have to read the full installation notes in the [INSTALL document](https://github.com/jmmv/kyua/blob/master/kyua/INSTALL).
+Building Kyua is a fairly straightforward process assuming you have all the dependencies in place. This assumes that you use one of the published release files; however, if you want to build the tree from the GitHub repository, you will have to read the full installation notes in the [INSTALL document](https://github.com/jmmv/kyua/blob/master/INSTALL).
 
-The quick recipe to build, say, Kyua 0.10, and install it alongside the rest of your system would involve the following steps:
+The quick recipe to build, say, Kyua 0.11, and install it alongside the rest of your system would involve the following steps:
 
-    $ tar xzvf kyua-0.10.tar.gz
-    $ cd kyua-0.10
+    $ tar xzvf kyua-0.11.tar.gz
+    $ cd kyua-0.11
     $ ./configure
     $ make
     $ make check
