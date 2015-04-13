@@ -68,7 +68,7 @@ plain_test_program{name='test2.sh'}
 
 # Listing the tests
 
-* To list the tests which will be run, type:
+To list the tests which will be run, type:
 
 ```
 kyua list
@@ -83,7 +83,7 @@ test2.sh:main
 
 # Running the tests
 
-* To run the all tests, type:
+To run the all tests, type:
 
 ```
 kyua test
@@ -101,7 +101,7 @@ Results saved to /home/crodrigues/.kyua/store/results.usr_home_crodrigues_kyua-q
 1/2 passed (1 failed)
 ```
 
-* To run only the first test, type:
+To run only the first test, type:
 
 ```
 kyua test test1.sh:main
