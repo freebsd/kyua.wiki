@@ -1,18 +1,45 @@
-# Introduction
-
-Kyua is a moderately complex package to build due to the lack of binary packages for some of its dependencies. This page provides brief instructions on how to install Kyua and gives references to other documents that may be helpful.
-
 # Binary packages
 
-The preferred mechanism to get Kyua is to use a binary package for your platform if at all available. Unfortunately, because Kyua is a very recent project, the availability of binary packages is reduced.
+The preferred mechanism to get Kyua is to use a binary package for your platform if at all available.  If not available, you will have to compile from sources as detailed in the next section.
 
 ## Fedora
 
-There is a `kyua-cli` package available on Fedora 17 onwards.
-* FreeBSD: There is a package in ports under the `ports/devel/kyua` directory.  You should be able to install it by typing `pkg install kyua`.
-* pkgsrc: There is a package in pkgsrc under the `pkgsrc/devel/kyua` directory.  pkgsrc is the NetBSD packages collection, but also runs on other operating systems such as other BSDs and multiple flavors of Linux.
-* OS X (Homebrew): There is a `kyua` package.  Install with `brew install kyua`.
-* Void Linux: There is a [`kyua` package](https://github.com/xtraeme/xbps-packages/tree/master/srcpkgs/kyua) available.
+There is a `kyua-cli` package available on Fedora 17 onwards.  Type the following to install:
+
+    yum install kyua-cli
+
+## FreeBSD
+
+There is a package in ports under the `ports/devel/kyua` directory.  Starting with FreeBSD 10.1, type the following to install:
+
+    pkg install kyua
+
+## Illumos (pkgsrc)
+
+To install Kyua on Illumos you must first [install pkgsrc](http://pkgsrc.joyent.com/installing.html); then type the following:
+
+    pkgin install kyua
+
+## NetBSD (pkgsrc)
+
+There is a package in pkgsrc under the `pkgsrc/devel/kyua` directory.  pkgsrc is the NetBSD packages collection, but also runs on other operating systems such as other BSDs and multiple flavors of Linux.  Type the following to install:
+
+    cd /usr/pkgsrc/devel/kyua && make install
+
+The following may work to install prebuilt binaries if they happen to be available for your platform:
+
+    pkg_add kyua
+    pkgin install kyua
+
+## OS X (Homebrew)
+
+There is a `kyua` package.  Type the following to install:
+
+    brew install kyua
+
+## Void Linux
+
+There is a [`kyua` package](https://github.com/xtraeme/xbps-packages/tree/master/srcpkgs/kyua) available.
 
 # Building from sources
 
