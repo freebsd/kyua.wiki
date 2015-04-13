@@ -6,9 +6,9 @@ Kyua is a moderately complex package to build due to the lack of binary packages
 
 The preferred mechanism to get Kyua is to use a binary package for your platform if at all available. Unfortunately, because Kyua is a very recent project, the availability of binary packages is reduced.
 
-To our knowledge, the following packages exist:
+## Fedora
 
-* Fedora: There is a `kyua-cli` package available on Fedora 17 onwards.
+There is a `kyua-cli` package available on Fedora 17 onwards.
 * FreeBSD: There is a package in ports under the `ports/devel/kyua` directory.  You should be able to install it by typing `pkg install kyua`.
 * pkgsrc: There is a package in pkgsrc under the `pkgsrc/devel/kyua` directory.  pkgsrc is the NetBSD packages collection, but also runs on other operating systems such as other BSDs and multiple flavors of Linux.
 * OS X (Homebrew): There is a `kyua` package.  Install with `brew install kyua`.
