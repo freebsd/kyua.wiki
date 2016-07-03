@@ -4,12 +4,12 @@ The [[ATF test framework|http://github.com/jmmv/atf]] provides a library and API
 
 ## Example ATF test - Bourne shell script
 
-The following example consists of one shell script, `atf_tests1.sh`, and one `Kyuafile` which references the shell script.  The shell script and the Kyuafile *must* be in the same directory.
+The following example consists of one shell script, `atf_tests1.sh`, and one `Kyuafile` which references the shell script.  The shell script and the Kyuafile *must* be in the same directory.  Also, you *must* grant executable permissions to `atf_tests1.sh`.
 
 ### atf_tests1.sh - test program with multiple test cases
 
 ```Bash
-#!/usr/local/bin/atf-sh
+#! /usr/bin/env atf-sh
 
 # #!/bin/sh should not be invoked directly.
 # We must call atf-sh which is a wrapper around /bin/sh.
@@ -145,6 +145,8 @@ atf_tests1.sh:test3
 atf_tests1.sh:test4
 ```
 
+If this does not work, double-check that `atf_tests1.sh` is executable and, if it is, run it as `./atf_tests1.sh -l` to get some diagnostic information.
+
 # Running the tests
 
 To run the all tests, type:
@@ -164,6 +166,8 @@ Results saved to /home/crodrigues/.kyua/store/results.usr_home_crodrigues_kyua-q
 
 2/4 passed (2 failed)
 ```
+
+If this does not work, double-check that `atf_tests1.sh` is executable and, if it is, run it as `./atf_tests1.sh -l` to get some diagnostic information.
 
 To run only the first test, type:
 
