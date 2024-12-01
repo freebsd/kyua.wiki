@@ -8,11 +8,11 @@ Visit [[Installation]] for details on how to install from binary packages (if av
 
 ### Kyuafile
 
-* A `Kyuafile` is used as input to the [[kyua|http://manned.org/kyua.1]] command-line utility.  The Kyuafile specifies other test programs to run as part of the test suite. The other test programs can be implemented in C, C++, shell script, or any other programming language.  
-* This document describes the [[`Kyuafile` format|http://manned.org/kyuafile.5]].
+* A `Kyuafile` is used as input to the [kyua](http://manned.org/kyua.1) command-line utility.  The Kyuafile specifies other test programs to run as part of the test suite. The other test programs can be implemented in C, C++, shell script, or any other programming language.  
+* This document describes the [Kyuafile format][http://manned.org/kyuafile.5).
 * Comments in `Kyuafile`s start with double hyphens, **--** , and continue to the end of the line.  (`Kyuafile`s are Lua scripts.)
-* A [[Kyuafile|http://manned.org/kyuafile.5]] *must* be in the same directory as the test program which it calls.  A single `Kyuafile` may invoke multiple test programs, but all the test programs specified in the Kyuafile must be in the same directory as the `Kyuafile`.
-* A [[Kyuafile|http://manned.org/kyuafile.5]] may include `Kyuafile`s from other directories.   This is how a single `Kyuafile` can be used to drive test programs in multiple directories.
+* A [Kyuafile](http://manned.org/kyuafile.5) *must* be in the same directory as the test program which it calls.  A single `Kyuafile` may invoke multiple test programs, but all the test programs specified in the Kyuafile must be in the same directory as the `Kyuafile`.
+* A [Kyuafile](http://manned.org/kyuafile.5) may include `Kyuafile`s from other directories.   This is how a single `Kyuafile` can be used to drive test programs in multiple directories.
 
 ### Writing a plain test
 
@@ -22,7 +22,7 @@ Visit [[Installation]] for details on how to install from binary packages (if av
 
 ### Writing an ATF test
 
-* The [[Automated Test Framework (ATF)|https://github.com/jmmv/atf#readme]] provides APIs in C, C++, and Bourne shell script for writing test programs.
+* The [Automated Test Framework (ATF)](https://github.com/freebsd/atf#readme) provides APIs in C, C++, and Bourne shell script for writing test programs.
 * An ATF test program can have multiple test cases in one program.
 * Refer to:
     * [[Writing an ATF test in Bourne shell script|Quickstart-atf-sh-test]]
@@ -30,14 +30,14 @@ Visit [[Installation]] for details on how to install from binary packages (if av
 
 ### Writing a TAP test
 
-* The [[Test Anything Protocol (TAP)|http://testanything.org/]] specifies a text format for test programs to communicate with a test harness.
-* The [[kyua TAP interface|http://people.freebsd.org/~rodrigc/kyua/kyua-tap-interface.7.html]] can be used to run test programs which use TAP.
+* The [Test Anything Protocol (TAP)|http://testanything.org/]] specifies a text format for test programs to communicate with a test harness.
+* The [kyua TAP interface](http://people.freebsd.org/~rodrigc/kyua/kyua-tap-interface.7.html) can be used to run test programs which use TAP.
 * Refer to:
     * [[Writing a TAP test|Quickstart-tap-test]]
 
 ## Executing a test suite
 
-To execute a test suite, `cd` to the directory that contains a [[Kyuafile|http://manned.org/kyuafile]] and type:
+To execute a test suite, `cd` to the directory that contains a [Kyuafile](http://manned.org/kyuafile) and type:
 
     kyua test
 
